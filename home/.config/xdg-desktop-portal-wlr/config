@@ -1,0 +1,3 @@
+[screencast]
+chooser_type=dmenu
+chooser_cmd=wmenu -i -l 10 -p 'Share:' -f 'Bitstream Vera Sans 8' -N 2c2e34 -n c5cdd9 -S c5cdd9 -s 2c2e34

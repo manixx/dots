@@ -17,6 +17,7 @@ cmake
 cryptsetup
 curl
 dbeaver
+dbus
 dhcpcd
 dive
 dmenu
@@ -44,6 +45,7 @@ git
 git-lfs
 grim
 grype
+gtk+3
 imlib2-devel
 intel-gpu-tools
 intel-ucode
@@ -62,6 +64,7 @@ libXft-devel
 libXinerama-devel
 libffi-devel
 libgomp-devel
+libnotify
 libsecret
 libspa-bluetooth
 linux-mainline
