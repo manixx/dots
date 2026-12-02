@@ -12,8 +12,10 @@ status=$(cat "$battery_dir/status")
 # Colors
 if [ "$capacity" -lt 15 ]; then
 	color="^fg(e06c75)"
-elif [ "$capacity" -lt 40 ]; then
+elif [ "$capacity" -lt 35 ]; then
 	color="^fg(e5c07b)"
+elif [ "$capacity" -lt 60 ]; then
+	color="^fg(c5cdd9)"
 else
 	color="^fg()"
 fi
@@ -59,7 +61,7 @@ if [ -n "$remaining_minutes" ]; then
 		-v m="$remaining_minutes" \
 		-v t="$until_empty" \
 		'BEGIN {
-			printf "%d%% (%.2fW) %.2fh ( %s)", c, p / 1000000, m / 60, t
+			printf "%d%% (%.2fW) %.2fh (🫠 %s)", c, p / 1000000, m / 60, t
 		}')
 else
 	output=$(awk -v c="$capacity" -v p="$power_now" \

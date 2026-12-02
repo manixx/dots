@@ -1,4 +1,3 @@
-ImageMagick
 acpid
 acpilight
 alsa-utils
@@ -17,7 +16,6 @@ cmake
 cryptsetup
 curl
 dbeaver
-dbus
 dhcpcd
 dive
 dmenu
@@ -26,15 +24,14 @@ dnscrypt-proxy
 docker
 docker-buildx
 docker-compose
+dosfstools
 duf
 dunst
 efibootmgr
 eza
 fcft-devel
 fd
-feh
 file
-font-awesome5
 font-hack-ttf
 foot
 fuse
@@ -45,9 +42,8 @@ git
 git-lfs
 grim
 grype
-gtk+3
 imlib2-devel
-intel-gpu-tools
+imv
 intel-ucode
 intel-video-accel
 iproute2
@@ -61,10 +57,8 @@ kubernetes-helm
 kubernetes-kind
 libX11-devel
 libXft-devel
-libXinerama-devel
 libffi-devel
 libgomp-devel
-libnotify
 libsecret
 libspa-bluetooth
 linux-mainline
@@ -134,7 +128,6 @@ ufw
 urlview
 uv
 void-repo-nonfree
-vpnc
 wget
 wl-clipboard
 wlr-randr
